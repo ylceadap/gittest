@@ -1,0 +1,16 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# virtual env
+.venv/
+venv/
+
+# env files
+.env
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
